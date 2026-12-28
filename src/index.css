@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #0b0f17;
+  --color-surface: #121826;
+  --color-surface-2: #192235;
+  --color-border: #253149;
+  --color-text: #f1f5f9;
+  --color-muted: #94a3b8;
+  --color-primary: #22d3ee;
+  --color-accent: #a78bfa;
+  --color-danger: #f43f5e;
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+}
+
+[data-theme='daylight'] {
+  --color-bg: #f6f7fb;
+  --color-surface: #ffffff;
+  --color-surface-2: #eef1f7;
+  --color-border: #d9e0ec;
+  --color-text: #0f172a;
+  --color-muted: #64748b;
+  --color-primary: #0284c7;
+  --color-accent: #7c3aed;
+  --color-danger: #e11d48;
+  --color-success: #059669;
+  --color-warning: #d97706;
+}
+
+[data-theme='cyber'] {
+  --color-bg: #050814;
+  --color-surface: #0b1124;
+  --color-surface-2: #121a36;
+  --color-border: #1e2e5c;
+  --color-text: #e6f4ff;
+  --color-muted: #7da0c4;
+  --color-primary: #00f5d4;
+  --color-accent: #ff2a85;
+  --color-danger: #ff4d6d;
+  --color-success: #00e676;
+  --color-warning: #ffd166;
+}
+
+[data-theme='ember'] {
+  --color-bg: #110b09;
+  --color-surface: #1b120f;
+  --color-surface-2: #271915;
+  --color-border: #3d2821;
+  --color-text: #fdf2ec;
+  --color-muted: #b39589;
+  --color-primary: #fb923c;
+  --color-accent: #ef4444;
+  --color-danger: #f43f5e;
+  --color-success: #4ade80;
+  --color-warning: #facc15;
+}
+
+[data-theme='moss'] {
+  --color-bg: #0d1412;
+  --color-surface: #141f1b;
+  --color-surface-2: #1c2b26;
+  --color-border: #2a4038;
+  --color-text: #edf7f2;
+  --color-muted: #8fb0a3;
+  --color-primary: #52d1a0;
+  --color-accent: #a3e635;
+  --color-danger: #fb7185;
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+}
+
+[data-theme='haunt'] {
+  --color-bg: #0e0a14;
+  --color-surface: #171021;
+  --color-surface-2: #221730;
+  --color-border: #37244d;
+  --color-text: #f5effb;
+  --color-muted: #a692bd;
+  --color-primary: #c084fc;
+  --color-accent: #fb923c;
+  --color-danger: #fb7185;
+  --color-success: #4ade80;
+  --color-warning: #f59e0b;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Android status bar, punch-hole camera, and gesture bar safe areas */
+.safe-top {
+  padding-top: max(env(safe-area-inset-top), 0px);
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom), 0px);
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 999px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
